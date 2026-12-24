@@ -2596,7 +2596,7 @@
     {
       "name": "photoprintagent",
       "source": "third_party/photoprintagent",
-      "description": "Order photo prints from PhotoPrintAgent with U.S. home delivery. Browse the live catalog with prices and shipping, upload photos, check crops in a print preview, estimate prices, and prepare a guest order for the buyer to approve. Payment happens on PhotoPrintAgent's own checkout, and orders can be tracked afterward."
+      "description": "Compare U.S. photo print prices, preview crops and track orders. Use saved photos or upload files with an HTTPS client. Review the photos, delivery address, total and terms before placing an order. Pay securely on PhotoPrintAgent."
     }
   ]
 }
