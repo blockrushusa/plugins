@@ -2592,6 +2592,11 @@
       "name": "stratosphere-diagrams",
       "source": "third_party/stratosphere-diagrams",
       "description": "Describe your architecture and preview the diagram in Grok. Open the same saved diagram in Stratosphere to edit or share it. Create and revise AWS, Azure and Google Cloud diagrams, flowcharts, ERDs and C4 models. A Stratosphere account is required. Plan limits and workspace permissions apply."
+    },
+    {
+      "name": "photoprintagent",
+      "source": "third_party/photoprintagent",
+      "description": "Order photo prints from PhotoPrintAgent with U.S. home delivery. Browse the live catalog with prices and shipping, upload photos, check crops in a print preview, estimate prices, and prepare a guest order for the buyer to approve. Payment happens on PhotoPrintAgent's own checkout, and orders can be tracked afterward."
     }
   ]
 }
